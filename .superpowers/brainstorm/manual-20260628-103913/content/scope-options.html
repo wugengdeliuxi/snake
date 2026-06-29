@@ -1,0 +1,54 @@
+<h2>改到参考图风格，需要补哪些？</h2>
+<p class="subtitle">先看范围。当前项目是 2D Canvas 网格蛇，参考图是强透视、密集蛇群、重 HUD 的 2.5D/3D 手游风格。</p>
+
+<div class="cards">
+  <div class="card" data-choice="quick" onclick="toggleSelect(this)">
+    <div class="card-image" style="height:220px;background:#111827;position:relative;overflow:hidden">
+      <div style="position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:22px 22px"></div>
+      <div style="position:absolute;left:24%;top:42%;display:flex;gap:5px">
+        <span style="width:18px;height:18px;border-radius:50%;background:#7dd3fc;box-shadow:0 0 16px #38bdf8"></span>
+        <span style="width:18px;height:18px;border-radius:50%;background:#7dd3fc"></span>
+        <span style="width:18px;height:18px;border-radius:50%;background:#7dd3fc"></span>
+        <span style="width:18px;height:18px;border-radius:50%;background:#7dd3fc"></span>
+      </div>
+      <div style="position:absolute;right:20px;top:16px;color:#34d399;font:bold 16px Arial">60s</div>
+      <div style="position:absolute;left:16px;top:18px;color:#34d399;font:bold 14px Arial">分数: 0</div>
+    </div>
+    <div class="card-body">
+      <h3>A. 快速美化</h3>
+      <p>换背景、蛇身、食物、按钮和文字样式。最快，但仍然明显是 2D 网格贪吃蛇。</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="two-point-five-d" onclick="toggleSelect(this)">
+    <div class="card-image" style="height:220px;background:#a8734d;position:relative;overflow:hidden">
+      <div style="position:absolute;inset:0;background-image:radial-gradient(ellipse at 20% 20%,rgba(255,255,255,.15),transparent 30%),linear-gradient(35deg,rgba(90,52,28,.35) 25%,transparent 25%,transparent 50%,rgba(90,52,28,.25) 50%,rgba(90,52,28,.25) 75%,transparent 75%);background-size:80px 80px"></div>
+      <div style="position:absolute;left:20%;top:12%;width:58%;height:188px;border-radius:90px;transform:rotate(6deg);border:30px solid #4ea1ff;box-shadow:0 12px 18px rgba(0,0,0,.35)"></div>
+      <div style="position:absolute;left:40%;top:102px;font:bold 34px Arial;color:#050505">Lv5632</div>
+      <div style="position:absolute;right:16px;top:16px;background:rgba(60,60,80,.72);color:white;padding:8px 14px;border-radius:4px">第1 您 5604</div>
+      <div style="position:absolute;left:18px;bottom:16px;background:#8fc9ff;border:2px solid #4b8ed0;border-radius:8px;width:66px;height:66px;color:#111;font:bold 18px Arial;display:flex;align-items:center;justify-content:center">速度</div>
+    </div>
+    <div class="card-body">
+      <h3>B. 2.5D 复刻（推荐）</h3>
+      <p>继续用 Canvas 2D，但做透视地面、圆球蛇身、大号等级字、排行榜、进度条和密集球堆。效果提升最大，风险适中。</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="true-3d" onclick="toggleSelect(this)">
+    <div class="card-image" style="height:220px;background:#b47b50;position:relative;overflow:hidden;perspective:420px">
+      <div style="position:absolute;inset:-80px;background:#b47b50;transform:rotateX(62deg) translateY(50px);box-shadow:inset 0 0 120px rgba(0,0,0,.2)"></div>
+      <div style="position:absolute;left:28%;top:-18px;width:42%;height:290px;border-radius:110px;transform:rotateX(42deg);border:36px solid #4f9cff;box-shadow:0 20px 28px rgba(0,0,0,.4)"></div>
+      <div style="position:absolute;left:36%;top:96px;font:bold 38px Arial;color:#050505">Lv5632</div>
+      <div style="position:absolute;right:8px;bottom:12px;width:78px;height:78px;background:#9fd0ff;border-radius:10px;border:2px solid #4b8ed0"></div>
+    </div>
+    <div class="card-body">
+      <h3>C. 真 3D 重做</h3>
+      <p>接入 3D 渲染、相机、材质、模型和碰撞映射。最接近参考图，但基本是重构，小游戏体积和性能风险更高。</p>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <h3>必须补的内容</h3>
+  <p>岩石地面素材、彩色球形食物/蛇身材质、主角头部和皇冠、排行榜 HUD、关卡进度条、左右技能按钮、暂停按钮、移动相机、更多 AI 蛇和食物密度。</p>
+</div>
